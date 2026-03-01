@@ -1,0 +1,39 @@
+.header {
+    width: 95vw; /* أقل شوي عشان يعطي حواف */
+    background-color: #ffffff; /* أبيض ناعم */
+    color: #004c45; /* نستخدم الأخضر للشعار والنص */
+    padding: 25px 60px;
+    margin: 15px auto; /* يعطيه مساحة حوله */
+    border-radius: 14px; /* الحواف المحيوفة  */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    position: relative;
+    top: 0;
+    left: 0;
+}
+
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.site-logo {
+    width: 80px;
+}
+
+.header-title {
+    font-size: 22px;
+    font-weight: 600;
+    color: #004c45;
+    margin: 0;
+}
+

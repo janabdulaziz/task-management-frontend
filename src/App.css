@@ -1,0 +1,262 @@
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background-color: #f9fafb;
+    color: #1f2937;
+}
+
+
+.page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+.main-header {
+    background-color: #fff;
+    color: #004c45;
+    padding: 20px 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.main-header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+
+.layout {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px 40px;
+    gap: 40px;
+}
+
+
+.left-panel,
+.right-panel {
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    padding: 25px 30px;
+}
+
+
+.left-panel {
+    width: 340px;
+    min-width: 300px;
+}
+
+.right-panel {
+    width: 600px;
+    flex-grow: 0;
+}
+
+
+.left-panel h2,
+.right-panel h1 {
+    margin-bottom: 20px;
+    color: #004c45;
+    text-align: center;
+}
+
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.left-panel input {
+    flex: 1;
+    height: 42px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+    outline: none;
+}
+
+.left-panel input:focus {
+    border-color: #004c45;
+}
+
+
+.left-panel button {
+    height: 42px;
+    padding: 0 20px;
+    border-radius: 8px;
+    background-color: #004c45;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+    white-space: nowrap;
+}
+
+.left-panel button:hover {
+    background-color: #01695d;
+}
+
+
+.search-results {
+    margin-top: 20px;
+}
+
+.search-results h3 {
+    color: #004c45;
+    margin-bottom: 12px;
+}
+
+.search-results ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.search-results li {
+    background: #ffffff;
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.search-task-content {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.done-label {
+    background-color: #d9f0e3;
+    color: #004c45;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f7f7f7;
+    border: 1px solid #e5e7eb;
+    padding: 12px 18px;
+    border-radius: 10px;
+    transition: background-color 0.3s ease;
+}
+
+.task-item:hover {
+    background-color: #eef5f3;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.actions button {
+    background-color: #004c45;
+    color: white;
+    border: none;
+    padding: 6px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.actions button:hover {
+    background-color: #01695d;
+}
+
+.add-section {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.add-section input {
+    flex: 1;
+    height: 42px;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+.add-section button {
+    height: 60px;
+    width: 130px;
+    background-color: #004c45;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 0 20px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 15px;
+    transition: background-color 0.3s ease;
+}
+
+.add-section button:hover {
+    background-color: #01695d;
+}
+
+@media (max-width: 900px) {
+    .layout {
+        flex-direction: column;
+        align-items: center;
+    }
+    .left-panel,
+    .right-panel {
+        width: 90%;
+    }
+}
+
+.filter-btn {
+    background-color: #256655;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-left: 20px;
+}
+
+.filter-btn:hover {
+    background-color: #1f5245;
+    transform: translateY(-1px);
+}
+
+.filter-btn.active {
+    background-color: #cccccc;
+    color: #003d34;
+    border: 1px solid #004c45;
+    transform: scale(1.02);
+}
